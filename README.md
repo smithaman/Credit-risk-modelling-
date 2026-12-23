@@ -43,8 +43,7 @@ decision threshold. Includes a Streamlit app that scores a single customer and e
 | [app.py](app.py) | Streamlit app: PD, risk band, decision, expected loss, top reasons |
 | `models/credit_risk_model.joblib` | Saved preprocessor, model, calibrator, thresholds and band cut-offs |
 | `outputs/predictions.csv` | Predictions for every customer in the scoring file |
-| [experiments_original.ipynb](experiments_original.ipynb) | Original exploratory notebook (EDA, neural-net and stacking experiments) |
-| [FC_Project_report.pdf](FC_Project_report.pdf) | Project report (revised edition) |
+| [experiments_original.ipynb](experiments_original.ipynb) | Original exploratory notebook (EDA, neural-net and stacking experiments)
 | `data/` | Training data (`train_dataset_final1.csv`) and scoring data (`validate_dataset_final.csv`) |
 
 ## How to run
